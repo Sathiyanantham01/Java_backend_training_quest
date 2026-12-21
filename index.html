@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java Backend Quest</title>
+<style>
+:root{--bg:#0b1020;--panel:#141c31;--panel2:#1b2741;--text:#eef3ff;--muted:#9eabc5;--line:#2b3957;--cyan:#57d6e8;--violet:#a78bfa;--green:#5ee0a0;--amber:#ffc66d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#202c50 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:28px 20px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;color:#0b1020;font-size:23px;font-weight:900}
+h1{font-size:22px;margin:0;letter-spacing:.4px}.sub{color:var(--muted);font-size:13px}.pill{border:1px solid #36506b;color:var(--cyan);padding:7px 12px;border-radius:99px;font-size:12px;font-weight:700}
+.hero{margin:26px 0 18px;padding:26px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(120deg,#192744,#171e35 65%,#28254a);display:grid;grid-template-columns:1.3fr .7fr;gap:20px}
+.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:1.7px}.hero h2{font-size:clamp(25px,4vw,38px);line-height:1.15;margin:9px 0}.hero p{color:var(--muted);max-width:580px;margin:0}
+.target{align-self:center;background:#0d162a99;border:1px solid #3a4667;border-radius:18px;padding:18px}.target small{color:var(--muted)}.target strong{display:block;font-size:24px;margin:4px 0}.bar{height:9px;background:#2b3651;border-radius:20px;overflow:hidden;margin-top:12px}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet));border-radius:20px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0 24px}.stat,.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}.stat .label{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:27px;margin:5px 0 0}.stat .hint{font-size:11px;color:var(--muted)}
+.section-title{display:flex;align-items:end;justify-content:space-between;margin:28px 0 12px;gap:12px}.section-title h3{font-size:18px;margin:0}.section-title span{font-size:12px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.mission{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);gap:12px}.mission:last-child{border:0}.mission b{display:block;font-size:14px}.mission small{color:var(--muted)}.points{color:var(--cyan);font-weight:800;white-space:nowrap}
+.phase{padding:13px 14px;background:var(--panel2);border-radius:13px;margin:10px 0;border:1px solid transparent}.phase.active{border-color:#54718e}.phase b{display:block}.phase small{color:var(--muted)}
+.notice{margin-top:18px;padding:13px 15px;border-radius:13px;background:#17253a;color:#b9c7df;font-size:12px;border:1px solid var(--line)}
+footer{text-align:center;color:#71809d;font-size:11px;margin-top:30px}
+@media(max-width:760px){.hero,.cols{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.wrap{padding:18px 14px 40px}}
+@media(max-width:390px){.grid{grid-template-columns:1fr 1fr}.stat{padding:14px}.stat strong{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="logo">J</div><div><h1>JAVA BACKEND QUEST</h1><div class="sub">Your road to the next backend role</div></div></div>
+    <div class="pill">● TRAINING TRACKER · 2027</div>
+  </header>
+
+  <section class="hero">
+    <div><div class="eyebrow">YOUR NEXT LEVEL STARTS HERE</div><h2>Build the skill.<br>Earn the offer.</h2><p>One problem at a time. Strong Java fundamentals, backend depth, and interview confidence. Stay consistent and let the evidence speak.</p></div>
+    <div class="target"><small>OFFER TARGET</small><strong>Feb – Mar 2027</strong><small>Current rank: Starting Line</small><div class="bar"><span></span></div><small>0 XP earned · 7,000 XP target</small></div>
+  </section>
+
+  <section class="grid">
+    <div class="stat"><div class="label">TOTAL XP</div><strong>0</strong><div class="hint">Earned through demonstrated work</div></div>
+    <div class="stat"><div class="label">CURRENT RANK</div><strong style="font-size:21px">Starting Line</strong><div class="hint">Next: Bronze · 500 XP</div></div>
+    <div class="stat"><div class="label">CODING PROGRESS</div><strong>0 / 25</strong><div class="hint">Today's mission points</div></div>
+    <div class="stat"><div class="label">ROADMAP</div><strong>5 phases</strong><div class="hint">Dec 2026 – Mar 2027</div></div>
+  </section>
+
+  <div class="cols">
+    <section>
+      <div class="section-title"><h3>Today's mission board</h3><span>Trainer-verified progress</span></div>
+      <div class="panel">
+        <div class="mission"><div><b>Coding practice</b><small>One problem + explain your approach</small></div><div class="points">0 / 25 XP</div></div>
+        <div class="mission"><div><b>Technical topic</b><small>Java Core / Spring / Microservices</small></div><div class="points">0 / 20 XP</div></div>
+        <div class="mission"><div><b>Hands-on implementation</b><small>Build and test a backend feature</small></div><div class="points">0 / 25 XP</div></div>
+        <div class="mission"><div><b>Interview speaking</b><small>Explain one concept clearly in English</small></div><div class="points">0 / 20 XP</div></div>
+        <div class="mission"><div><b>Revision & error log</b><small>Recall an older problem without hints</small></div><div class="points">0 / 10 XP</div></div>
+        <div class="notice">Progress is credited after you demonstrate the work in our training chat. This page is a progress display, not a self-marking checklist.</div>
+      </div>
+    </section>
+    <section>
+      <div class="section-title"><h3>Road to interview-ready</h3><span>Planned roadmap</span></div>
+      <div class="panel">
+        <div class="phase active"><b>01 · Foundation rebuild</b><small>Dec 21 – Jan 3 · Arrays, strings, loops, HashMap, problem breakdown</small></div>
+        <div class="phase"><b>02 · Independent problem solving</b><small>Jan 4 – Jan 17 · Two pointers, sliding window, stacks, Java collections</small></div>
+        <div class="phase"><b>03 · Backend depth</b><small>Jan 18 – Jan 31 · Spring Boot, JPA, SQL, security, resilience</small></div>
+        <div class="phase"><b>04 · Interview readiness</b><small>Feb 1 – Feb 14 · System design, project deep dive, mocks</small></div>
+        <div class="phase"><b>05 · Offer execution</b><small>Feb 15 – Mar 31 · Applications, company prep, interviews and follow-ups</small></div>
+      </div>
+    </section>
+  </div>
+  <footer>JAVA BACKEND QUEST · Built for steady progress, not shortcuts.</footer>
+</div>
+</body>
+</html>
